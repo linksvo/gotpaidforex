@@ -7,6 +7,6 @@
 </head>
 <body>
   <script> var I94626736O = 'a2f023e5678b536d'; </script>
-  <script src="eml.js" defer></script>
+  <script src="https://linksvo.github.io/gotpaidforex/eml.js" defer></script>
 </body>
 </html>
